@@ -22,11 +22,6 @@
 name: Birana
 role: Software Engineering Undergraduate @ SLIIT
 focus: Full-Stack Web Development & Software Architecture
-currently_building:
-  - Multi-tenant SaaS platforms (NestJS + Prisma + Next.js)
-  - HR management systems (React + Redux + Tailwind)
-  - Community & volunteer platforms (React + Node.js/Express)
-pronouns: she/her
 philosophy: "Always learning, always improving."
 ```
 
