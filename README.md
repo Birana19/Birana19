@@ -25,10 +25,6 @@ focus: Full-Stack Web Development & Software Architecture
 philosophy: "Always learning, always improving."
 ```
 
-- 🔭 Currently deep in **full-stack architecture** — REST APIs, multi-tier apps, and clean, scalable database design
-- 🌱 Exploring **software testing methodologies** (TDD, CI/CD, Scrum) and software metrics
-- 💬 Ask me about **React, Node.js/Express, Prisma, PostgreSQL, MongoDB**
-- ⚡ Fun fact: my commit history runs on caffeine
 
 <br/>
 
